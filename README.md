@@ -1,4 +1,4 @@
-# Christmas-wishes-
+# Christmas-wishes
 wishes and cards for love ones 
 # Evergreen Christmas Studio
 
