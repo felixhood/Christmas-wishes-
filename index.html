@@ -1,118 +1,160 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#10251e" />
-  <meta name="description" content="Create and share beautiful Christmas wishes with colleagues, bosses, friends and loved ones." />
-  <title>Christmas Wishes — Share a Little Joy</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#073d2b">
+  <title>Evergreen Christmas Studio | Share the Joy</title>
+  <meta name="description" content="Create and share beautiful personalised Christmas wishes with Evergreen Christmas Studio.">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">✳</span><span>Evergreen <small>CHRISTMAS STUDIO</small></span></a>
-    <a class="top-link" href="#create">Create a wish <span>↗</span></a>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="eyebrow"><span class="eyebrow-line"></span> A SEASON TO SHARE JOY <span class="eyebrow-line"></span></div>
-      <h1>Make someone's<br><em>Christmas brighter.</em></h1>
-      <p class="hero-copy">A thoughtful message can mean the world. Create a beautiful Christmas wish for your boss, colleagues, team, friends or someone special — then share it in seconds.</p>
-      <a class="primary-cta" href="#create">Create your Christmas card <span>↓</span></a>
-      <div class="hero-note"><span class="sparkle">✦</span> Made for the people who make life meaningful</div>
+<header class="navbar">
+  <a href="#" class="brand">
+    <span class="brand-icon">✦</span>
+    <span>EVERGREEN <small>CHRISTMAS STUDIO</small></span>
+  </a>
+  <a href="#create" class="nav-button">Create a Wish</a>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">✦ THE SEASON OF GIVING ✦</span>
+    <h1>Make Their Christmas <em>Magical.</em></h1>
+    <p>Beautiful words. Beautiful memories. Create a personalised Christmas greeting and share the joy with everyone who matters.</p>
+    <a href="#create" class="gold-button">Create Your Christmas Wish →</a>
+    <div class="hero-note">✧ FREE TO USE · NO ACCOUNT REQUIRED ✧</div>
+  </div>
+  <div class="hero-decoration">
+    <div class="ornament">✦</div>
+    <div class="hero-card">
+      <div class="wreath">❋</div>
+      <p class="hero-small">WISHING YOU A</p>
+      <h2>Merry<br>Christmas</h2>
+      <div class="gold-line"></div>
+      <p class="hero-small">AND A PROSPEROUS NEW YEAR</p>
+      <span class="hero-star">✧ ✦ ✧</span>
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <span class="eyebrow">SPREAD LOVE THIS SEASON</span>
+  <h2>A Message Can Make Someone's Day.</h2>
+  <p>From your workplace to your family, let your Christmas wishes carry warmth, appreciation and happiness.</p>
+</section>
+
+<main id="create" class="creator-section">
+  <div class="section-heading">
+    <span class="eyebrow">YOUR CHRISTMAS MESSAGE</span>
+    <h2>Create Something Special</h2>
+    <p>Personalise your greeting below and share it with someone special.</p>
+  </div>
+
+  <div class="creator-grid">
+    <section class="editor panel">
+      <h3>✦ Personalise Your Card</h3>
+
+      <label for="recipient">Recipient's name</label>
+      <input id="recipient" type="text" placeholder="e.g. Mr. Johnson">
+
+      <label for="relationship">Choose who you're greeting</label>
+      <select id="relationship">
+        <option value="general">Everyone</option>
+        <option value="boss">Boss / Manager</option>
+        <option value="worker">Colleague / Worker</option>
+        <option value="friend">Friend</option>
+        <option value="family">Family</option>
+        <option value="love">Someone Special</option>
+      </select>
+
+      <label for="message">Your Christmas message</label>
+      <textarea id="message" rows="5" placeholder="Write your heartfelt Christmas message..."></textarea>
+
+      <label>Choose your card style</label>
+      <div class="themes">
+        <button class="theme active" data-theme="emerald" type="button">Emerald & Gold</button>
+        <button class="theme red" data-theme="berry" type="button">Christmas Red</button>
+        <button class="theme snow" data-theme="snow" type="button">Winter Snow</button>
+      </div>
+
+      <label for="sender">Your name (optional)</label>
+      <input id="sender" type="text" placeholder="From: Your name">
+
+      <button id="updateCard" class="gold-button full-button" type="button">Update My Card ✦</button>
     </section>
 
-    <section class="showcase" aria-label="Christmas greeting card preview">
-      <div class="showcase-card">
-        <div class="card-topline"><span>SEASON'S GREETINGS</span><span>✦ 2026 ✦</span></div>
-        <div class="ornament">✧</div>
-        <div class="tree">✳</div>
-        <div class="showcase-message">May your days be<br><em>merry & bright.</em></div>
-        <p>Wishing you peace, joy and beautiful moments this Christmas.</p>
-        <div class="card-signature">WITH WARM WISHES <span>♥</span></div>
-      </div>
-      <div class="showcase-caption"><span class="caption-dot"></span> A little warmth, beautifully wrapped.</div>
-    </section>
-
-    <section class="create-section" id="create">
-      <div class="section-heading">
-        <div class="eyebrow left">YOUR MESSAGE, YOUR WAY</div>
-        <h2>Create a wish <em>that feels personal.</em></h2>
-        <p>Fill in a few details. Your card updates instantly and is ready to share.</p>
-      </div>
-      <div class="builder">
-        <form class="form-panel" id="wishForm">
-          <label for="recipient">Who are you wishing?</label>
-          <input id="recipient" maxlength="50" placeholder="e.g. Mr. Mensah, my team, Ama..." />
-          <label for="relationship">Choose the occasion for</label>
-          <select id="relationship">
-            <option value="A valued boss">A boss / supervisor</option>
-            <option value="My wonderful colleagues">Colleagues</option>
-            <option value="My amazing team">My team / workers</option>
-            <option value="A dear friend">A friend</option>
-            <option value="Someone special">Someone special</option>
-            <option value="My family">Family</option>
-            <option value="A loved one">A loved one</option>
-            <option value="Everyone">Everyone</option>
-          </select>
-          <label for="message">Your Christmas message</label>
-          <textarea id="message" rows="5" maxlength="420">May this Christmas bring you peace, happiness and countless reasons to smile. Thank you for being part of my journey. Wishing you and your family a joyful festive season and a prosperous New Year!</textarea>
-          <div class="char-count"><span id="count">—</span> / 420 characters</div>
-          <label for="sender">Your name (optional)</label>
-          <input id="sender" maxlength="45" placeholder="From..." />
-          <label>Choose a card style</label>
-          <div class="themes" role="group" aria-label="Card style">
-            <button type="button" class="theme-choice active" data-theme="forest"><span class="swatch forest"></span> Evergreen</button>
-            <button type="button" class="theme-choice" data-theme="berry"><span class="swatch berry"></span> Berry</button>
-            <button type="button" class="theme-choice" data-theme="gold"><span class="swatch gold"></span> Golden</button>
-          </div>
-          <div class="form-actions">
-            <button class="button button-dark" type="submit">Update my card <span>↗</span></button>
-            <button class="button button-light" type="button" id="resetBtn">Start over</button>
-          </div>
-        </form>
-
-        <div class="preview-panel">
-          <div class="preview-label"><span>LIVE PREVIEW</span><span class="live-dot"></span></div>
-          <article class="wish-card forest" id="wishCard">
-            <div class="wish-card-inner">
-              <div class="wish-card-top"><span>✦ MERRY CHRISTMAS ✦</span><span>2026</span></div>
-              <div class="card-stars">✧　·　✦　·　✧</div>
-              <div class="card-greeting">Dear <span id="previewRecipient">Someone special</span>,</div>
-              <h3>Joy to<br><em>your world.</em></h3>
-              <p id="previewMessage">May this Christmas bring you peace, happiness and countless reasons to smile. Thank you for being part of my journey. Wishing you and your family a joyful festive season and a prosperous New Year!</p>
-              <div class="wish-divider">✳</div>
-              <div class="preview-from" id="previewSender">With warm wishes</div>
-              <div class="card-bottom">PEACE · LOVE · JOY</div>
-            </div>
-          </article>
-          <div class="share-area">
-            <p>Share your card</p>
-            <div class="share-buttons">
-              <button class="share-button whatsapp" id="whatsappBtn"><span>◉</span> WhatsApp</button>
-              <button class="share-button email" id="emailBtn"><span>✉</span> Email</button>
-              <button class="share-button copy" id="copyBtn"><span>⧉</span> Copy link</button>
-            </div>
-            <div class="share-hint" id="shareHint" aria-live="polite">Your personal greeting link will be created when you share.</div>
-          </div>
+    <section class="preview-area">
+      <div class="preview-label">YOUR LIVE PREVIEW</div>
+      <div id="greetingCard" class="greeting-card emerald">
+        <div class="card-border">
+          <div class="card-top">✦ ❄ ✦</div>
+          <div class="card-wreath">❋</div>
+          <p class="card-kicker">A SEASON OF JOY</p>
+          <h2>Merry<br>Christmas</h2>
+          <p class="card-recipient">To Everyone</p>
+          <div class="card-divider"></div>
+          <p id="previewMessage" class="card-message">May your Christmas be filled with happiness, peace, love and beautiful memories. Wishing you a wonderful festive season!</p>
+          <p id="previewSender" class="card-sender">With warm wishes</p>
+          <div class="card-footer">✧ EVERGREEN CHRISTMAS STUDIO ✧</div>
         </div>
       </div>
-    </section>
 
-    <section class="closing">
-      <div class="closing-star">✦</div>
-      <h2>Joy grows when<br><em>we share it.</em></h2>
-      <p>Send a little kindness this Christmas. It might be exactly what someone needs.</p>
-      <a href="#create">Create another wish ↑</a>
+      <div class="share-actions">
+        <button id="whatsapp" class="share-button whatsapp" type="button">WhatsApp</button>
+        <button id="email" class="share-button email" type="button">Email</button>
+        <button id="copy" class="share-button copy" type="button">Copy Wish</button>
+        <button id="download" class="share-button download" type="button">Download Card</button>
+      </div>
+      <p class="small-note">Sharing opens your WhatsApp or email app. You choose when to send the message.</p>
     </section>
-  </main>
+  </div>
+</main>
 
-  <footer><span>EVERGREEN CHRISTMAS STUDIO</span><span>Made with warmth · 2026</span></footer>
-  <script src="script.js"></script>
+<section class="occasions">
+  <div class="section-heading">
+    <span class="eyebrow">WORDS FROM THE HEART</span>
+    <h2>Choose an Occasion</h2>
+    <p>Need inspiration? Select a message to get started.</p>
+  </div>
+
+  <div class="occasion-grid">
+    <button class="occasion-card" data-message="Wishing you a Merry Christmas and a prosperous New Year. Thank you for your leadership, guidance and support. May the coming year bring greater success and happiness.">
+      <span>👔</span><strong>For Your Boss</strong><small>Respect & appreciation</small>
+    </button>
+    <button class="occasion-card" data-message="Merry Christmas to an amazing colleague! It has been wonderful working with you. May this season bring you happiness, peace and success in the coming year.">
+      <span>🤝</span><strong>For Colleagues</strong><small>Teamwork & friendship</small>
+    </button>
+    <button class="occasion-card" data-message="Merry Christmas to my wonderful family! May our home always be filled with love, laughter, good health and endless blessings.">
+      <span>🏡</span><strong>For Family</strong><small>Love & togetherness</small>
+    </button>
+    <button class="occasion-card" data-message="Merry Christmas to someone truly special. May your days be filled with happiness, beautiful surprises and all the wonderful things you deserve.">
+      <span>❤️</span><strong>For Someone Special</strong><small>Warmth & affection</small>
+    </button>
+    <button class="occasion-card" data-message="Merry Christmas! Thank you for being a wonderful friend. May joy, peace and new opportunities follow you throughout the festive season and beyond.">
+      <span>🎁</span><strong>For Friends</strong><small>Fun & happiness</small>
+    </button>
+    <button class="occasion-card" data-message="Season's greetings! Thank you for your dedication and hard work. Wishing you and your family a peaceful Christmas and a successful New Year.">
+      <span>✨</span><strong>For Workers</strong><small>Gratitude & recognition</small>
+    </button>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="closing-star">✦</div>
+  <h2>Let Love Be the Greatest Gift.</h2>
+  <p>One message. One smile. A thousand beautiful memories.</p>
+  <a href="#create" class="gold-button">Create Your Greeting</a>
+</section>
+
+<footer>
+  <div class="brand footer-brand">✦ EVERGREEN CHRISTMAS STUDIO</div>
+  <p>Making Christmas more meaningful, one wish at a time.</p>
+  <small>© <span id="year"></span> Evergreen Christmas Studio. All rights reserved.</small>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
